@@ -1,0 +1,10 @@
+# IT System Log Analyzer — Centralized Cross-Location Threat Correlation & Explainable Risk Assessment
+# Note: The built-in system runs out-of-the-box using standard Python 3.9+ with ZERO external dependencies!
+# The following libraries are optional for standard production deployments or notebook explorations:
+
+fastapi>=0.100.0
+uvicorn>=0.22.0
+scikit-learn>=1.2.0
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
